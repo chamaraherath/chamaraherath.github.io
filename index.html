@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chamara Herath — Full Stack Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAV ─────────────────────────────────────────────────── -->
+  <nav class="nav">
+    <span class="nav-logo">CH<span class="accent">.</span></span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────────────────── -->
+  <section class="hero" id="about">
+
+    <!-- cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- floating decorative code elements -->
+    <div class="float-el float-el--1 mono" data-speed="0.5">&lt;/&gt;</div>
+    <div class="float-el float-el--2 mono" data-speed="0.8">{ }</div>
+    <div class="float-el float-el--3 mono" data-speed="0.35">( )</div>
+    <div class="float-el float-el--4" data-speed="0.6">◈</div>
+    <div class="float-el float-el--5" data-speed="0.25">⬡</div>
+    <div class="float-el float-el--6 mono" data-speed="0.7">01</div>
+
+    <div class="hero-inner">
+
+      <!-- LEFT: Text -->
+      <div class="hero-content">
+        <p class="hero-label"><span class="dot"></span> Open to opportunities</p>
+        <h1 class="hero-name">
+          Hi, I'm<br />
+          <span class="hero-name-bold">Chamara</span><span class="accent-dot">.</span>
+        </h1>
+        <p class="hero-subtitle mono">Full Stack Engineer <span class="accent">//</span> 12+ years</p>
+        <p class="hero-bio">
+          I build high-performance, cloud-native systems — from radiation therapy
+          platforms at Elekta to SaaS products handling 80 million records.
+          Clean architecture. Reliable at scale. Code that lasts.
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn-primary">View My Work</a>
+          <a href="#contact" class="btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">12<span class="accent">+</span></span>
+            <span class="stat-label">Years</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">99<span class="accent">%</span></span>
+            <span class="stat-label">Uptime</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">80M<span class="accent">+</span></span>
+            <span class="stat-label">Records</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Interactive photo -->
+      <div class="hero-visual">
+        <div class="profile-tilt-wrap" id="profileTilt">
+          <div class="profile-ring profile-ring--outer"></div>
+          <div class="profile-ring profile-ring--inner"></div>
+          <img src="assets/profile.png" alt="Chamara Herath" class="profile-img" />
+          <div class="profile-badge mono">
+            <span class="badge-dot"></span> @ Elekta AB, Stockholm
+          </div>
+          <div class="profile-shine" id="profileShine"></div>
+        </div>
+
+        <!-- floating code card -->
+        <div class="code-card mono" id="codeCard">
+          <span class="cc-kw">const</span> <span class="cc-var">chamara</span> = {<br />
+          &nbsp;&nbsp;<span class="cc-key">role</span>: <span class="cc-str">"Full Stack"</span>,<br />
+          &nbsp;&nbsp;<span class="cc-key">years</span>: <span class="cc-num">12</span>,<br />
+          &nbsp;&nbsp;<span class="cc-key">uptime</span>: <span class="cc-str">"99%"</span><br />
+          }
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll-hint mono">scroll_down()</div>
+  </section>
+
+  <!-- ── SKILLS ────────────────────────────────────────────────── -->
+  <section class="section" id="skills">
+    <div class="container">
+      <p class="section-label mono">// core competencies</p>
+      <h2 class="section-title">What I Build With</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">⬡</div>
+          <h3>Backend</h3>
+          <div class="tag-list">
+            <span class="tag">C# .NET</span>
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Python</span>
+            <span class="tag">gRPC</span>
+            <span class="tag">RESTful APIs</span>
+            <span class="tag">SignalR</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <h3>Frontend</h3>
+          <div class="tag-list">
+            <span class="tag">Angular</span>
+            <span class="tag">React</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">RxJS</span>
+            <span class="tag">Three.js</span>
+            <span class="tag">NgRx</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⬢</div>
+          <h3>Cloud & DevOps</h3>
+          <div class="tag-list">
+            <span class="tag">Kubernetes</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Helm</span>
+            <span class="tag">ArgoCD</span>
+            <span class="tag">GitOps</span>
+            <span class="tag">Azure DevOps</span>
+            <span class="tag">AWS</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">◎</div>
+          <h3>Data & Messaging</h3>
+          <div class="tag-list">
+            <span class="tag">MSSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Redis</span>
+            <span class="tag">RabbitMQ</span>
+            <span class="tag">Kafka</span>
+            <span class="tag">ZeroMQ</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">◇</div>
+          <h3>Architecture</h3>
+          <div class="tag-list">
+            <span class="tag">Microservices</span>
+            <span class="tag">Event-Driven</span>
+            <span class="tag">DDD</span>
+            <span class="tag">CQRS</span>
+            <span class="tag">Clean Architecture</span>
+            <span class="tag">SOLID</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⬙</div>
+          <h3>Testing & Methods</h3>
+          <div class="tag-list">
+            <span class="tag">TDD / BDD</span>
+            <span class="tag">SpecFlow</span>
+            <span class="tag">Cypress</span>
+            <span class="tag">Jest</span>
+            <span class="tag">MSTest</span>
+            <span class="tag">SAFe / Agile</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ────────────────────────────────────────────── -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <p class="section-label mono">// work experience</p>
+      <h2 class="section-title">Where I've Worked</h2>
+
+      <div class="timeline">
+
+        <!-- Elekta -->
+        <div class="tl-item">
+          <div class="tl-marker">
+            <div class="tl-dot active"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Senior Software Engineer</h3>
+                <p class="tl-company">Elekta AB <span class="tl-location">— Stockholm, Sweden</span></p>
+              </div>
+              <span class="tl-period mono">Apr 2025 — Present</span>
+            </div>
+            <p class="tl-desc">
+              Building cloud-native software for LINAC radiation therapy systems — where reliability isn't a preference, it's a requirement. Working on real-time clinical workflows, device integration, and 3D visualisation tools directly used in patient treatment.
+            </p>
+            <div class="tl-highlights">
+              <div class="highlight">Managing 13 Angular micro-frontend apps with Three.js 3D visualisations</div>
+              <div class="highlight">C# .NET 6–9 backend services using gRPC, RabbitMQ, ZeroMQ & SignalR</div>
+              <div class="highlight">80% code coverage across unit, integration & E2E test suites</div>
+              <div class="highlight">Kubernetes deployments via Docker, Helm & ArgoCD with GitOps</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OpusXenta -->
+        <div class="tl-item">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Lead Full Stack Engineer</h3>
+                <p class="tl-company">OpusXenta <span class="tl-location">— Australia / Sri Lanka R&D</span></p>
+              </div>
+              <span class="tl-period mono">Jan 2021 — Apr 2025</span>
+            </div>
+            <p class="tl-desc">
+              Led engineering on Byond — a multi-tenant SaaS platform for the death care industry, serving 70+ clients across Australia, USA, New Zealand and the UK. Managed 80M records with 99% uptime.
+            </p>
+            <div class="tl-highlights">
+              <div class="highlight">Led 8-person team across Sales, Booking, Persons & Location modules</div>
+              <div class="highlight">Data pipeline handling 1M record transfers daily</div>
+              <div class="highlight">Cut deployment times by 70% through containerisation</div>
+              <div class="highlight">Streamlined CI/CD cutting release time by 80%, reliability to 95%</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Virtusa -->
+        <div class="tl-item">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Senior Full Stack Engineer</h3>
+                <p class="tl-company">Virtusa <span class="tl-location">— USA Consultancy</span></p>
+              </div>
+              <span class="tl-period mono">Aug 2019 — Jan 2021</span>
+            </div>
+            <p class="tl-desc">
+              MRI Report Gateway — a .NET-based centralised reporting platform used by 120+ clients across the USA. Focused on report generation, scheduling, and automated distribution at 99% operational efficiency.
+            </p>
+            <div class="tl-highlights">
+              <div class="highlight">Backend generation & scheduling engine for reports at scale</div>
+              <div class="highlight">Collaborated with a team of 6 on performance and reliability</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- XOFT -->
+        <div class="tl-item">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Software Engineer</h3>
+                <p class="tl-company">XOFT Technologies <span class="tl-location">— Norway / SoftOne AB Sweden</span></p>
+              </div>
+              <span class="tl-period mono">Jan 2014 — Aug 2019</span>
+            </div>
+            <p class="tl-desc">
+              Xmarina — a startup modernising harbor management across Norway and Sweden. Served 40 clients with accounting integrations and a mobile app for live Regatta race tracking.
+            </p>
+            <div class="tl-highlights">
+              <div class="highlight">Maintained 40 customer applications with smooth harbor operations</div>
+              <div class="highlight">Designed Land Booking & Sales, enhancing 80% of core features</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ─────────────────────────────────────────────── -->
+  <section class="section" id="education">
+    <div class="container container-narrow">
+      <p class="section-label mono">// education</p>
+      <h2 class="section-title">Academic Background</h2>
+      <div class="edu-card">
+        <div class="edu-icon mono">BSc</div>
+        <div>
+          <h3>Bachelor of Computer Science (Hons)</h3>
+          <p class="edu-school">University College Dublin, Ireland</p>
+          <p class="edu-period mono">Oct 2008 — Jan 2013</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ───────────────────────────────────────────────── -->
+  <section class="section section-alt" id="contact">
+    <div class="container container-narrow center">
+      <p class="section-label mono">// contact</p>
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="contact-sub">Whether it's a new opportunity, a collaboration, or just a conversation about tech — I'm open to it.</p>
+      <div class="contact-links">
+        <a href="mailto:chamaraherathvch@gmail.com" class="contact-item">
+          <span class="contact-icon">✉</span>
+          <span>chamaraherathvch@gmail.com</span>
+        </a>
+        <a href="http://www.linkedin.com/in/vijitha-chamara-herath-950b7166" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <span class="contact-icon">in</span>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/chamaraherath" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <span class="contact-icon">⌥</span>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <span class="mono">Chamara Herath</span>
+    <span class="footer-sep">·</span>
+    <span>Stockholm, Sweden</span>
+    <span class="footer-sep">·</span>
+    <span class="mono">2026</span>
+  </footer>
+
+  <!-- ── ANIMATIONS ─────────────────────────────────────────── -->
+  <script>
+    (function () {
+      const profileTilt = document.getElementById('profileTilt');
+      const profileShine = document.getElementById('profileShine');
+      const cursorGlow = document.getElementById('cursorGlow');
+      const codeCard = document.getElementById('codeCard');
+      const floatEls = document.querySelectorAll('.float-el');
+
+      let targetX = 0, targetY = 0;
+      let currentX = 0, currentY = 0;
+
+      function lerp(a, b, t) { return a + (b - a) * t; }
+
+      // Track mouse
+      document.addEventListener('mousemove', function (e) {
+        // Normalise to -1 … +1 relative to viewport centre
+        targetX = (e.clientX / window.innerWidth  - 0.5) * 2;
+        targetY = (e.clientY / window.innerHeight - 0.5) * 2;
+
+        // Cursor glow follows immediately
+        cursorGlow.style.left = e.clientX + 'px';
+        cursorGlow.style.top  = e.clientY + 'px';
+
+        // Shine highlight inside image follows immediately
+        const shineX = ((e.clientX / window.innerWidth)  * 100).toFixed(1);
+        const shineY = ((e.clientY / window.innerHeight) * 100).toFixed(1);
+        profileShine.style.background =
+          'radial-gradient(circle at ' + shineX + '% ' + shineY + '%, rgba(255,255,255,0.10) 0%, transparent 65%)';
+      });
+
+      // Smooth animation loop
+      function animate() {
+        currentX = lerp(currentX, targetX, 0.07);
+        currentY = lerp(currentY, targetY, 0.07);
+
+        // 3-D head-tilt on photo (feels like it's looking at you)
+        const rotY =  currentX * 18;   // left/right lean
+        const rotX = -currentY * 14;   // up/down lean
+        profileTilt.style.transform =
+          'perspective(900px) rotateX(' + rotX + 'deg) rotateY(' + rotY + 'deg)';
+
+        // Code card floats in opposite direction slightly (parallax depth)
+        codeCard.style.transform =
+          'translateX(' + (-currentX * 10) + 'px) translateY(' + (-currentY * 8) + 'px)';
+
+        // Each floating decoration moves at its own depth speed
+        floatEls.forEach(function (el) {
+          var speed = parseFloat(el.dataset.speed) || 0.4;
+          el.style.transform =
+            'translate(' + (currentX * speed * 28) + 'px, ' + (currentY * speed * 28) + 'px)';
+        });
+
+        requestAnimationFrame(animate);
+      }
+
+      animate();
+
+      // Subtle tilt reset when mouse leaves window
+      document.addEventListener('mouseleave', function () {
+        targetX = 0;
+        targetY = 0;
+      });
+    })();
+  </script>
+
+</body>
+</html>
